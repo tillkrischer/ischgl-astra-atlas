@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta
+      name="description"
+      content="Explore the lift history of Ischgl and Samnaun on an interactive terrain map of the Silvretta Arena, from 1963 to 2026."
+    />
+    <title>Ischgl–Samnaun Lift Atlas · Alpine Archive</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="atlas.js" type="module"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="mast-inner">
+        <a class="brand" href="./" aria-label="Alpine Archive home"
+          ><img src="mark.svg" alt="" width="34" height="34" /><b
+            >Alpine Archive</b
+          ></a
+        >
+        <nav aria-label="Atlas navigation">
+          <button id="nav-map" class="nav-item active">
+            <i data-icon="map"></i><span>Map explorer</span>
+          </button>
+          <button id="nav-index" class="nav-item">
+            <i data-icon="list"></i><span>Lift index</span>
+          </button>
+          <button id="nav-sources" class="nav-item">
+            <i data-icon="book"></i><span>Sources</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <header class="intro">
+        <div>
+          <p class="eyebrow location">
+            <span class="signal"></span>SILVRETTA ARENA
+            <span class="slash">/</span> AT + CH
+          </p>
+          <h1>Ischgl–Samnaun</h1>
+          <p class="dek">
+            A year-by-year map of the lifts that built the resort.
+          </p>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>1963<span>–</span>2026</strong
+            ><small>Documented period</small>
+          </div>
+          <div>
+            <strong id="current-total">46</strong
+            ><small>Current facilities</small>
+          </div>
+        </div>
+      </header>
+      <div class="atlas">
+        <section class="map-column" aria-label="Historical lift map">
+          <div class="map" id="map">
+            <svg
+              id="map-canvas"
+              role="img"
+              aria-label="Terrain and ski lifts at Ischgl and Samnaun"
+            ></svg>
+            <div class="layer-control">
+              <button
+                class="map-pill"
+                id="layers"
+                aria-expanded="false"
+                aria-controls="layer-options"
+              >
+                <i data-icon="layers"></i>Map layers<i data-icon="down"></i>
+              </button>
+              <div class="layer-options" id="layer-options" hidden>
+                <label
+                  ><input id="pistes-toggle" type="checkbox" checked /> Modern
+                  pistes</label
+                ><label
+                  ><input id="names-toggle" type="checkbox" checked /> Place
+                  names</label
+                ><label
+                  ><input id="codes-toggle" type="checkbox" checked /> Lift
+                  codes</label
+                >
+              </div>
+            </div>
+            <div class="map-nav">
+              <button
+                id="fit"
+                title="Fit resort to map"
+                aria-label="Fit resort to map"
+              >
+                <i data-icon="fit"></i>
+              </button>
+              <div>
+                <button id="zoom-in" title="Zoom in" aria-label="Zoom in">
+                  <i data-icon="plus"></i></button
+                ><button id="zoom-out" title="Zoom out" aria-label="Zoom out">
+                  <i data-icon="minus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="map-foot">
+              <span class="north"><i data-icon="north"></i>N</span
+              ><span class="scale"
+                ><span id="scale-line"></span><span id="scale-text"></span
+              ></span>
+            </div>
+            <div class="attribution">
+              <a
+                href="https://www.openstreetmap.org/copyright"
+                target="_blank"
+                rel="noopener"
+                >© OpenStreetMap</a
+              ><span> · </span><button id="attribution">Terrain credits</button>
+            </div>
+            <p class="map-message" id="loading" role="status">
+              Loading terrain…
+            </p>
+          </div>
+          <div class="legend">
+            <strong>Built</strong>
+            <div id="era-legend"></div>
+          </div>
+          <section class="timeline" aria-label="Construction timeline">
+            <div class="timeline-year">
+              <label class="eyebrow" for="year">MAP YEAR</label
+              ><output id="year-value" for="year">2026</output>
+            </div>
+            <div class="slider-box">
+              <input
+                type="range"
+                id="year"
+                min="1963"
+                max="2026"
+                value="2026"
+                step="1"
+                aria-label="Map year"
+              />
+              <div class="ticks" id="ticks"></div>
+            </div>
+            <button
+              id="play"
+              class="play"
+              title="Play timeline"
+              aria-label="Play timeline"
+            >
+              <i data-icon="play"></i>
+            </button>
+          </section>
+        </section>
+        <aside class="directory" id="directory">
+          <div class="directory-head">
+            <div class="panel-top">
+              <span class="eyebrow"
+                ><i data-icon="list"></i> LIFT DIRECTORY</span
+              ><span class="count" id="count">46</span>
+            </div>
+            <h2 id="dir-heading">Lifts in 2026</h2>
+            <label class="search"
+              ><i data-icon="search"></i
+              ><input
+                id="search"
+                type="search"
+                autocomplete="off"
+                placeholder="Find a lift or map code"
+                aria-label="Find a lift in the selected year"
+            /></label>
+          </div>
+          <div class="lift-list" id="lift-list"></div>
+          <div class="directory-end">
+            <span class="small-line"></span>Select a lift to see its history
+          </div>
+        </aside>
+      </div>
+      <footer>
+        <span
+          >Alpine Archive <span class="foot-slash">/</span> Silvretta
+          Arena</span
+        ><span>Historical lift atlas</span>
+      </footer>
+    </main>
+    <dialog id="dialog">
+      <div class="dialog-shell">
+        <div class="dialog-head">
+          <span class="eyebrow" id="dialog-kicker"></span
+          ><button id="close" class="icon-btn" aria-label="Close dialog">
+            <i data-icon="x"></i>
+          </button>
+        </div>
+        <div id="dialog-body"></div>
+      </div>
+    </dialog>
+    <noscript
+      >This interactive map needs JavaScript.
+      <a href="lifts.json">Download the current lift inventory</a>.</noscript
+    >
+  </body>
+</html>

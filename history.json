@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Silvrettabahn",
+    "code": "H-A1-1963",
+    "corridor": "A1",
+    "year": 1963,
+    "endYear": 1983,
+    "type": "Aerial tram",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The first cable car from Ischgl reached Idalp on 15 December 1963. It was replaced by a six-person gondola in 1983."
+  },
+  {
+    "name": "Idjochlift",
+    "code": "H-B3-1963",
+    "corridor": "B3",
+    "year": 1963,
+    "endYear": 1980,
+    "type": "Surface lift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The original tow from Idalp to Idjoch opened alongside the Silvrettabahn in December 1963. It was Austria’s longest tow lift at the time."
+  },
+  {
+    "name": "Höllbodenlift",
+    "code": "H-C1-1966",
+    "corridor": "C1",
+    "year": 1966,
+    "endYear": 1978,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "Opened in December 1966, giving skiers a way back from Höllboden to Idalp. The area’s first chairlift replaced it in 1978."
+  },
+  {
+    "name": "Velilllift",
+    "code": "H-B1-1970",
+    "corridor": "B1",
+    "year": 1970,
+    "endYear": 1995,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "Expanded the gentle ski terrain above Idalp in 1970. A parallel tow was added in 1981. The Velill chairlift took over in 1995."
+  },
+  {
+    "name": "Edelweißlift Mathon",
+    "code": "H-G1-1972",
+    "corridor": "G1",
+    "year": 1972,
+    "endYear": 2009,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The Edelweiß tow moved from Ischgl to Mathon for the 1972/73 season. The practice lift at Mathon replaced it in 2009."
+  },
+  {
+    "name": "Pardatschgratbahn",
+    "code": "H-A2-1973",
+    "corridor": "A2",
+    "year": 1973,
+    "endYear": 1990,
+    "type": "Gondola",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/pardatschgratbahn",
+    "notes": "The first four-person Pardatschgrat gondola opened in March 1973 with an intermediate station. The modern direct route differs."
+  },
+  {
+    "name": "Höllkarlift I",
+    "code": "H-C2-1973",
+    "corridor": "C2",
+    "year": 1973,
+    "endYear": 1998,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The Höllkar tow started carrying skiers in March 1973. A chairlift replaced the two Höllkar tows in 1998."
+  },
+  {
+    "name": "Palinkopflift",
+    "code": "H-D1-1973",
+    "corridor": "D1",
+    "year": 1973,
+    "endYear": 1983,
+    "type": "Surface lift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/palinkopfbahn",
+    "notes": "The original Palinkopf drag lift opened up this sector in 1973. The operator’s lift history dates its two-seat successor to 1983."
+  },
+  {
+    "name": "Sassgalunlift",
+    "code": "H-C3-1974",
+    "corridor": "C3",
+    "year": 1974,
+    "endYear": 1997,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "This tow opened a route toward the inner Fimba valley in 1974. A six-seat chair took over in 1997."
+  },
+  {
+    "name": "Paznauner Tajalift",
+    "code": "H-E1-1975",
+    "corridor": "E1",
+    "year": 1975,
+    "endYear": 2003,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "One of two tows added in the inner Fimba valley in summer 1975. A six-seat chair replaced it in 2003."
+  },
+  {
+    "name": "Bodenalmlift",
+    "code": "H-E3-1975",
+    "corridor": "E3",
+    "year": 1975,
+    "endYear": 2000,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "Built in summer 1975, the Bodenalm tow served this sector until a four-seat chairlift replaced it in 2000."
+  },
+  {
+    "name": "Fimbabahn",
+    "code": "H-A3-1976",
+    "corridor": "A3",
+    "year": 1976,
+    "endYear": 1998,
+    "type": "Gondola",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "Ischgl’s third major access lift, originally fitted with four-person cabins. Its successor reused equipment from the 1983 Silvrettabahn."
+  },
+  {
+    "name": "Pardatschgratlift",
+    "code": "H-B8-1976",
+    "corridor": "B8",
+    "year": 1976,
+    "endYear": 2002,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "This steep tow climbed from above Idalp to Pardatschgrat. The six-seat Gratbahn replaced it in 2002."
+  },
+  {
+    "name": "Sonnenlift",
+    "code": "H-B5-1977",
+    "corridor": "B5",
+    "year": 1977,
+    "endYear": 2011,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The beginners’ tow above Idalp opened in December 1977 and gave way to a six-seat chairlift in 2011."
+  },
+  {
+    "name": "Höllbodenbahn",
+    "code": "H-C1-1978",
+    "corridor": "C1",
+    "year": 1978,
+    "endYear": 1989,
+    "type": "Chairlift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The arena’s first chairlift opened in February 1978. The two-seat chair was replaced by a four-seat lift in 1989."
+  },
+  {
+    "name": "Höllspitzlift",
+    "code": "H-E2-1978",
+    "corridor": "E2",
+    "year": 1978,
+    "endYear": 1994,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The tow above Paznauner Taja opened in January 1978. A four-seat chairlift replaced it in 1994."
+  },
+  {
+    "name": "Visnitzlift",
+    "code": "H-N2-1978",
+    "corridor": "N2",
+    "year": 1978,
+    "endYear": 1994,
+    "type": "Surface lift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/visnitzbahn",
+    "notes": "The operator dates construction to 1978. The tow opened in the 1978/79 season and was replaced by the first Visnitz chairlift in 1994."
+  },
+  {
+    "name": "Viderjochlift I",
+    "code": "H-N4-1978",
+    "corridor": "N4",
+    "year": 1978,
+    "endYear": 2003,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "Opened in December 1978 as part of the cross-border connection. Viderjochbahn I replaced it in 2003."
+  },
+  {
+    "name": "Alp Trider Sattellift",
+    "code": "H-N6-1978",
+    "corridor": "N6",
+    "year": 1978,
+    "endYear": 2000,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The Alp Trida tow formed part of the Swiss lift network that opened in December 1978. The present chairlift followed in 2000."
+  },
+  {
+    "name": "Schwarzwandlift",
+    "code": "H-D2-1979",
+    "corridor": "D2",
+    "year": 1979,
+    "endYear": 2000,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "The tow behind Restaurant Schwarzwand relieved the Palinkopf sector. Its successor, the Zeblasbahn, took a different line. The map shows that later corridor."
+  },
+  {
+    "name": "Idjochbahn",
+    "code": "H-B3-1980",
+    "corridor": "B3",
+    "year": 1980,
+    "endYear": 2001,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "Tyrol’s first detachable three-seat chairlift replaced the original Idjoch tow. An eight-seat chair took over in 2001."
+  },
+  {
+    "name": "Höllkarlift II",
+    "code": "H-C2-1980",
+    "corridor": "C2",
+    "year": 1980,
+    "endYear": 1998,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "A second tow expanded the Höllkar sector in 1980. Both tows gave way to the six-seat Höllkarbahn in 1998."
+  },
+  {
+    "name": "Mullerlift",
+    "code": "H-M2-1980",
+    "corridor": "M2",
+    "year": 1980,
+    "endYear": 1991,
+    "type": "Surface lift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "Built in 1980, this tow was replaced by a four-seat chairlift in 1991. Its equipment was reused at Alp Trider Eck."
+  },
+  {
+    "name": "Viderjochlift II",
+    "code": "H-O4-1980",
+    "corridor": "O4",
+    "year": 1980,
+    "endYear": 2004,
+    "type": "Surface lift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "This Swiss tow climbed from the Planer Salaas sector toward the border. A six-seat chair took its place in 2004."
+  },
+  {
+    "name": "Silvrettabahn",
+    "code": "H-A1-1983",
+    "corridor": "A1",
+    "year": 1983,
+    "endYear": 1998,
+    "type": "Gondola",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "Six-person cabins replaced the original aerial tram. In 1998 equipment from this lift was reused on the Fimba route."
+  },
+  {
+    "name": "Palinkopfbahn",
+    "code": "H-D1-1983",
+    "corridor": "D1",
+    "year": 1983,
+    "endYear": 1996,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/palinkopfbahn",
+    "notes": "The operator’s Palinkopf history dates the first fixed two-seat chair to 1983. A detachable four-seat chair succeeded it in 1996/97."
+  },
+  {
+    "name": "Gampenbahn",
+    "code": "H-E4-1988",
+    "corridor": "E4",
+    "year": 1988,
+    "endYear": 2018,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/gampenbahn",
+    "notes": "Built in five months in 1988, the four-seat chair connected Gampenalpe with Palinkopf. It served for 30 years."
+  },
+  {
+    "name": "Höllbodenbahn",
+    "code": "H-C1-1989",
+    "corridor": "C1",
+    "year": 1989,
+    "endYear": 2000,
+    "type": "Chairlift",
+    "source": "https://de.wikipedia.org/wiki/Silvretta_Arena#Geschichte",
+    "notes": "This four-seat chair replaced the double chair in 1989. An eight-seat version took its place in 2000."
+  },
+  {
+    "name": "Pardatschgratbahn",
+    "code": "H-A2-1990",
+    "corridor": "A2",
+    "year": 1990,
+    "endYear": 2014,
+    "type": "Gondola",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/pardatschgratbahn",
+    "notes": "A four-person gondola with an intermediate station. In 2014 its lower section closed. The upper section survives as the Pardoramabahn."
+  },
+  {
+    "name": "Mullerbahn",
+    "code": "H-M2-1991",
+    "corridor": "M2",
+    "year": 1991,
+    "endYear": 2010,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The four-seat Muller chairlift replaced a tow in 1991. The six-seat installation with orange hoods followed in 2010."
+  },
+  {
+    "name": "Flimjochbahn",
+    "code": "H-B2-1993",
+    "corridor": "B2",
+    "year": 1993,
+    "endYear": 2016,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/flimjochbahn",
+    "notes": "The four-seat chair on the Idalp–Viderjoch connection carried 30 million passengers before its replacement in 2016."
+  },
+  {
+    "name": "Velilleckbahn",
+    "code": "H-F1-1993",
+    "corridor": "F1",
+    "year": 1993,
+    "endYear": 2019,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/velilleckbahn",
+    "notes": "This two-seat lift reused equipment from Höllboden. Its 2019 successor extended farther uphill, so the mapped modern corridor is longer."
+  },
+  {
+    "name": "Visnitzbahn",
+    "code": "H-N2-1994",
+    "corridor": "N2",
+    "year": 1994,
+    "endYear": 2019,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/visnitzbahn",
+    "notes": "This detachable four-seat chair carried about 24 million passengers between 1994 and its replacement in 2019."
+  },
+  {
+    "name": "Palinkopfbahn",
+    "code": "H-D1-1996",
+    "corridor": "D1",
+    "year": 1996,
+    "endYear": 2017,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/winter/facilities-at-a-glance/palinkopfbahn",
+    "notes": "This four-seat detachable chair opened for the 1996/97 winter. It was succeeded by the six-seat Palinkopfbahn."
+  },
+  {
+    "name": "Sassgalunbahn",
+    "code": "H-C3-1997",
+    "corridor": "C3",
+    "year": 1997,
+    "endYear": 2025,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The fixed six-seat Sassgalun chair replaced the tow. A new eight-seat chairlift followed in 2025."
+  },
+  {
+    "name": "Fimbabahn",
+    "code": "H-A3-1998",
+    "corridor": "A3",
+    "year": 1998,
+    "endYear": 2007,
+    "type": "Gondola",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The second Fimbabahn reused six-person gondola equipment from the Silvrettabahn. The eight-person Fimbabahn opened in 2007."
+  },
+  {
+    "name": "Höllkarbahn",
+    "code": "H-C2-1998",
+    "corridor": "C2",
+    "year": 1998,
+    "endYear": 2026,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The detachable six-seat chair replaced two Höllkar tows. The operator dates the eight-seat replacement to 2026."
+  },
+  {
+    "name": "Höllbodenbahn",
+    "code": "H-C1-2000",
+    "corridor": "C1",
+    "year": 2000,
+    "endYear": 2025,
+    "type": "Chairlift",
+    "source": "https://www.ischgl.com/en/silvrettaseilbahnag/about-the-company/history",
+    "notes": "The first eight-seat Höllboden chair replaced the four-seat installation. A new eight-seat lift followed in 2025."
+  }
+]
